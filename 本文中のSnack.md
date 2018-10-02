@@ -4,6 +4,7 @@
 - https://snack.expo.io/@rnic-books/rnes1-element-with-function
 - https://snack.expo.io/@rnic-books/rnes1-colorfulbox-with-color-prop
 - https://snack.expo.io/@rnic-books/rnes1-colorbox-as-functional
+- https://snack.expo.io/@rnic-books/rnes1-colorbox-as-class
 
 ## 演習6
 
