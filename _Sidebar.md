@@ -1,5 +1,4 @@
 ### [[演習問題集]]
-- [[第4章]]
-  - Expo SnackによるHello World!
+- [[4. Expo SnackによるHello World!|第4章]]
 - [[第5章]]
 - [[第6章]]
