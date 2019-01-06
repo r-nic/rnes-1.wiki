@@ -127,21 +127,61 @@ export default class App extends Component {
   }
 }
 ```
-"### Code5-16
+
+### Code5-16
 ```jsx
-```"
-"### Code5-17
+const ColorBox = ( props ) => (
+  return <View style={{ backgroundColor: props.color, width: 100, height: 100 }}></View>
+);
+```
+
+### Code5-17
 ```jsx
-```"
-"### Code5-18
+var ColorBox = function (props) {
+  return (
+    <View style={{ backgroundColor: props.color, width:100, height:100 }}></View>
+  );
+}
+```
+
+### Code5-18
 ```jsx
-```"
-"### Code5-19
+<ColorBox color="red" />
+<ColorBox color="green" />
+<ColorBox color="blue" />
+```
+
+### Code5-19
 ```jsx
-```"
-"### Code5-20
+class ColorBox extends Component {
+  render() {
+    return (
+      <View style={{ backgroundColor: this.props.color, width: 100, height: 100 }}></View>
+    );
+  }
+}
+```
+
+### Code5-20
 ```jsx
-```"
+// 修正対象
+const ColorBox = (props) => {
+  return <View style={{ backgroundColor: props.color, width: 100, height: 100 }}></View>;
+};
+
+// 利用例
+export default class App extends Component {
+  render() {
+    return (
+      <View style={styles.container}>
+        <ColorBox color="red" width="100" height="200" />
+        <ColorBox color="green" width="200" height="100" />
+        <ColorBox color="blue" width="200" height="200" />
+      </View>
+    );
+  }
+}
+```
 "### Code5-21
 ```jsx
 ```"
