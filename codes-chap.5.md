@@ -46,12 +46,110 @@ let greetingMessage = (
 
 ### Code5-7
 ```jsx
+function fullName(firstName, lastName) {
+  // 姓名の前後の空白を除去した上で文字列を連結
+  return lastName.trim() + ' ' + firstName.trim();
+}
+
+let lastName = ' 岩手 ';
+let firstName = ' 太郎 ';
+let greetingMessage = (
+  <View>
+    <Text>こんにちは、{fullName(firstName, lastName)} さん！</Text>
+  </View>
+);
 ```
 
 ### Code5-8
 ```jsx
+let boxColor = 'blue';
+let colorfulBox = <View style={{ backgroundColor: boxColor, width: 100, height: 100 }} ></View>
 ```
 
 ### Code5-9
 ```jsx
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center'
+  }
+});
 ```
+
+### Code5-10
+```jsx
+render() {
+  return (
+    <View style={styles.container} >
+      <Text></Text>
+    </View>
+  );
+}
+```
+
+### Code5-11
+```jsx
+// 引数の文字列の前に"メッセージ: "を追加するだけの関数
+function generateMessage(message) {
+  return `メッセージ: ${message}`;
+}
+
+export default class App extends Component {
+  render() {
+    // 以下のコードを修正して、generateMessage('こんにちは')
+    // を実行した結果を出力してください
+    return (
+      <View style={styles.container}>
+        <Text></Text>
+      </View>
+    );
+  }
+}
+```
+
+### Code5-12
+```jsx
+```
+
+### Code5-13
+```jsx
+
+```
+
+### Code5-14
+```jsx
+```"
+"### Code5-15
+```jsx
+```"
+"### Code5-16
+```jsx
+```"
+"### Code5-17
+```jsx
+```"
+"### Code5-18
+```jsx
+```"
+"### Code5-19
+```jsx
+```"
+"### Code5-20
+```jsx
+```"
+"### Code5-21
+```jsx
+```"
+"### Code5-22
+```jsx
+```"
+"### Code5-23
+```jsx
+```"
+"### Code5-24
+```jsx
+```"
+"### Code5-25
+```jsx
+```"
