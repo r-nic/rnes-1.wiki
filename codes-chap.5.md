@@ -79,6 +79,26 @@ const styles = StyleSheet.create({
 
 ### Code5-10
 ```jsx
+<Text ellipsizeMode=mode>長い文字列はellipsizeModeで調整できます。</Text>
+```
+
+### Code5-11
+```jsx
+<Text ellipsizeMode={mode}>長い文字列はellipsizeModeで調整できます。</Text>
+```
+
+### Code5-12
+```jsx
+<Text ellipsizeMode={{mode}}>長い文字列はellipsizeModeで調整できます。</Text>
+```
+
+### Code5-13
+```jsx
+<Text ellipsizeMode="mode">長い文字列はellipsizeModeで調整できます。</Text>
+```
+
+### Code5-14
+```jsx
 render() {
   return (
     <View style={styles.container} >
@@ -88,7 +108,7 @@ render() {
 }
 ```
 
-### Code5-11
+### Code5-15
 ```jsx
 // 引数の文字列の前に"メッセージ: "を追加するだけの関数
 function generateMessage(message) {
@@ -107,22 +127,6 @@ export default class App extends Component {
   }
 }
 ```
-
-### Code5-12
-```jsx
-```
-
-### Code5-13
-```jsx
-
-```
-
-### Code5-14
-```jsx
-```"
-"### Code5-15
-```jsx
-```"
 "### Code5-16
 ```jsx
 ```"
