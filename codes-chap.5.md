@@ -182,15 +182,25 @@ export default class App extends Component {
   }
 }
 ```
-"### Code5-21
+### Code5-21
 ```jsx
-```"
-"### Code5-22
+class ColorBox extends Component {
+  // 既定の描画用メソッドを定義
+}
+```
+
+### Code5-22
 ```jsx
-```"
-"### Code5-23
+export default class App extends Component {
+…
+}
+```
+
+### Code5-23
 ```jsx
-```"
+AppRegistry.registerComponent('SomeProject', () => YourDefaultComponent);
+```
+
 "### Code5-24
 ```jsx
 ```"
