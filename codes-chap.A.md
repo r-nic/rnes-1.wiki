@@ -17,3 +17,13 @@ export default class App extends Component {
   }
 }
 ```
+
+### CodeA-3
+```jsx
+let message = 'Hello Render';
+```
+
+### CodeA-4
+```jsx
+<Text>{message}</Text>
+```
