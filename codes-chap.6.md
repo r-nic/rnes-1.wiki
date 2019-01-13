@@ -9,7 +9,7 @@ class Hello extends Component {
 }
 ```
 
-### Code6-
+### Code6-2
 ```jsx
 export default class LotsOfHellos extends Component {
   render() {
@@ -24,7 +24,7 @@ export default class LotsOfHellos extends Component {
 }
 ```
 
-### Code6-
+### Code6-3
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -61,7 +61,7 @@ export default class LotsOfLongHellos extends Component {
 }
 ```
 
-### Code6-
+### Code6-4
 ```jsx
 class Rectangle extends Component {
   render() {
@@ -74,7 +74,7 @@ class Rectangle extends Component {
 }
 ```
 
-### Code6-
+### Code6-5
 ```jsx
 export default class App extends Component {
   render() {
@@ -92,7 +92,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-
+### Code6-6
 ```jsx
 class HeaderedRectangle extends Component {
   render() {
@@ -142,7 +142,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-
+### Code6-7
 ```jsx
 export default class App extends Component {
   render() {
@@ -155,7 +155,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-
+### Code6-8
 ```jsx
 class Hello extends Component {
   render() {
@@ -166,7 +166,7 @@ class Hello extends Component {
 }
 ```
 
-### Code6-
+### Code6-9
 ```jsx
 class LongHello extends Component {
   render() {
@@ -177,7 +177,7 @@ class LongHello extends Component {
 }
 ```
 
-### Code6-
+### Code6-10
 ```jsx
 export default class LotsOfLongHellos extends Component {
   render() {
@@ -193,7 +193,7 @@ export default class LotsOfLongHellos extends Component {
 }
 ```
 
-### Code6-
+### Code6-11
 ```jsx
 import React, { Component } from 'react';
 import { View } from 'react-native';
@@ -219,7 +219,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-
+### Code6-12
 ```jsx
 import React from 'react';
 import { View, Image } from 'react-native';
@@ -260,7 +260,7 @@ export const Article = ({ title, description, uri }) => (
 );
 ```
 
-### Code
+### Code6-13
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
