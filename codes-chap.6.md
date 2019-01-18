@@ -162,6 +162,13 @@ export default class App extends Component {
 
 ### Code 6-9
 ```jsx
+Hello.defaultProps = {
+  name: '名無し'
+};
+```
+
+### Code 6-10
+```jsx
 class Hello extends Component {
   render() {
     return (
@@ -171,7 +178,7 @@ class Hello extends Component {
 }
 ```
 
-### Code 6-10
+### Code 6-11
 ```jsx
 class LongHello extends Component {
   render() {
@@ -182,7 +189,7 @@ class LongHello extends Component {
 }
 ```
 
-### Code 6-11
+### Code 6-12
 ```jsx
 export default class LotsOfLongHellos extends Component {
   render() {
@@ -198,7 +205,7 @@ export default class LotsOfLongHellos extends Component {
 }
 ```
 
-### Code 6-12
+### Code 6-13
 ```jsx
 import React, { Component } from 'react';
 import { View } from 'react-native';
@@ -224,7 +231,7 @@ export default class App extends Component {
 }
 ```
 
-### Code 6-13
+### Code 6-14
 ```jsx
 import React from 'react';
 import { View, Image } from 'react-native';
@@ -265,7 +272,7 @@ export const Article = ({ title, description, uri }) => (
 );
 ```
 
-### Code 6-14
+### Code 6-15
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -285,14 +292,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code 6-15
+### Code 6-16
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number +1};
 });
 ```
 
-### Code 6-16
+### Code 6-17
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number + props.step};
@@ -300,26 +307,26 @@ this.setState((prevState, props) => {
 ```
 
 
-### Code 6-17
+### Code 6-18
 ```jsx
 this.setState(prevState => {
   return {number: prevState.number + 1};
 });
 ```
 
-### Code 6-18
+### Code 6-19
 ```jsx
 this.setState(() => {
   return {date: Date()};
 });
 ```
 
-### Code 6-19
+### Code 6-20
 ```jsx
 this.setState({date: Date()});
 ```
 
-### Code 6-20
+### Code 6-21
 ```jsx
 var number = 1;
 var id = setInterval( () => {
@@ -328,14 +335,14 @@ var id = setInterval( () => {
 }, 1000);
 ```
 
-### Code 6-21
+### Code 6-22
 ```jsx
 var id = setInterval( () => {
   目的の動作
 }, 1000);
 ```
 
-### Code 6-22
+### Code 6-23
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -360,14 +367,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code 6-23
+### Code 6-24
 ```jsx
 constructor(props) {
   // ここにコードを追加　
 }
 ```
 
-### Code 6-24
+### Code 6-25
 ```jsx
 constructor(props) {
   super(props);
@@ -378,7 +385,7 @@ constructor(props) {
 }
 ```
 
-### Code 6-25
+### Code 6-26
 ```jsx
 import React, { Component } from 'react';
 import { Text, View, TextInput, StyleSheet } from 'react-native';
