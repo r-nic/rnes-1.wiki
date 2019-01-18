@@ -1,4 +1,4 @@
-### Code6-1
+### Code 6-1
 ```jsx
 class Hello extends Component {
   render() {
@@ -9,7 +9,7 @@ class Hello extends Component {
 }
 ```
 
-### Code6-2
+### Code 6-2
 ```jsx
 export default class LotsOfHellos extends Component {
   render() {
@@ -24,7 +24,12 @@ export default class LotsOfHellos extends Component {
 }
 ```
 
-### Code6-3
+### Code 6-3
+```jsx
+<コンポーネント名  Prop名={this.props.Prop名} …>
+```
+
+### Code 6-4
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -61,7 +66,7 @@ export default class LotsOfLongHellos extends Component {
 }
 ```
 
-### Code6-4
+### Code 6-5
 ```jsx
 class Rectangle extends Component {
   render() {
@@ -74,7 +79,7 @@ class Rectangle extends Component {
 }
 ```
 
-### Code6-5
+### Code6-6
 ```jsx
 export default class App extends Component {
   render() {
@@ -92,7 +97,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-6
+### Code 6-7
 ```jsx
 class HeaderedRectangle extends Component {
   render() {
@@ -142,7 +147,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-7
+### Code 6-8
 ```jsx
 export default class App extends Component {
   render() {
@@ -155,7 +160,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-8
+### Code 6-9
 ```jsx
 class Hello extends Component {
   render() {
@@ -166,7 +171,7 @@ class Hello extends Component {
 }
 ```
 
-### Code6-9
+### Code 6-10
 ```jsx
 class LongHello extends Component {
   render() {
@@ -177,7 +182,7 @@ class LongHello extends Component {
 }
 ```
 
-### Code6-10
+### Code 6-11
 ```jsx
 export default class LotsOfLongHellos extends Component {
   render() {
@@ -193,7 +198,7 @@ export default class LotsOfLongHellos extends Component {
 }
 ```
 
-### Code6-11
+### Code 6-12
 ```jsx
 import React, { Component } from 'react';
 import { View } from 'react-native';
@@ -219,7 +224,7 @@ export default class App extends Component {
 }
 ```
 
-### Code6-12
+### Code 6-13
 ```jsx
 import React from 'react';
 import { View, Image } from 'react-native';
@@ -260,7 +265,7 @@ export const Article = ({ title, description, uri }) => (
 );
 ```
 
-### Code6-13
+### Code 6-14
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -280,14 +285,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code
+### Code 6-15
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number +1};
 });
 ```
 
-### Code
+### Code 6-16
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number + props.step};
@@ -295,26 +300,26 @@ this.setState((prevState, props) => {
 ```
 
 
-### Code
+### Code 6-17
 ```jsx
 this.setState(prevState => {
   return {number: prevState.number + 1};
 });
 ```
 
-### Code
+### Code 6-18
 ```jsx
 this.setState(() => {
   return {date: Date()};
 });
 ```
 
-### Code
+### Code 6-19
 ```jsx
 this.setState({date: Date()});
 ```
 
-### Code
+### Code 6-20
 ```jsx
 var number = 1;
 var id = setInterval( () => {
@@ -323,14 +328,14 @@ var id = setInterval( () => {
 }, 1000);
 ```
 
-### Code
+### Code 6-21
 ```jsx
 var id = setInterval( () => {
   目的の動作
 }, 1000);
 ```
 
-### Code
+### Code 6-22
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -355,14 +360,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code
+### Code 6-23
 ```jsx
 constructor(props) {
   // ここにコードを追加　
 }
 ```
 
-### Code
+### Code 6-24
 ```jsx
 constructor(props) {
   super(props);
@@ -373,7 +378,7 @@ constructor(props) {
 }
 ```
 
-### Code
+### Code 6-25
 ```jsx
 import React, { Component } from 'react';
 import { Text, View, TextInput, StyleSheet } from 'react-native';
