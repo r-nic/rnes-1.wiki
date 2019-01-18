@@ -1,10 +1,10 @@
-### CodeA-1
+### Code A-1
 ```jsx
 {'abc' + 'def'}
 ````
 
 
-### CodeA-2
+### Code A-2
 ```jsx
 export default class App extends Component {
   render() {
@@ -18,12 +18,12 @@ export default class App extends Component {
 }
 ```
 
-### CodeA-3
+### Code A-3
 ```jsx
 let message = 'Hello Render';
 ```
 
-### CodeA-4
+### Code A-4
 ```jsx
 <Text>{message}</Text>
 ```
