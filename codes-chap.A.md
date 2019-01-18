@@ -99,23 +99,14 @@ class Hello extends Component {
 ### Code A-12
 ```jsx
 class LongHello extends Component {
-
   render(){
-
     return (
-
       <Text>
-
         <Text>こんにちは{this.props.name}さん! </Text>
-
         <Text>今日は{this.props.weather}ですね。</Text>
-
       </Text>
-
     );
-
   }
-
 }
 ```
 
