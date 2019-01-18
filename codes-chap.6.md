@@ -274,6 +274,14 @@ export const Article = ({ title, description, uri }) => (
 
 ### Code 6-15
 ```jsx
+constructor(props) {
+  super(props);
+  this.state = {number: 1};
+}
+```
+
+### Code 6-16
+```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
 
@@ -292,14 +300,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code 6-16
+### Code 6-17
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number +1};
 });
 ```
 
-### Code 6-17
+### Code 6-18
 ```jsx
 this.setState((prevState, props) => {
   return {number: prevState.number + props.step};
@@ -307,26 +315,26 @@ this.setState((prevState, props) => {
 ```
 
 
-### Code 6-18
+### Code 6-19
 ```jsx
 this.setState(prevState => {
   return {number: prevState.number + 1};
 });
 ```
 
-### Code 6-19
+### Code 6-20
 ```jsx
 this.setState(() => {
   return {date: Date()};
 });
 ```
 
-### Code 6-20
+### Code 6-21
 ```jsx
 this.setState({date: Date()});
 ```
 
-### Code 6-21
+### Code 6-22
 ```jsx
 var number = 1;
 var id = setInterval( () => {
@@ -335,14 +343,14 @@ var id = setInterval( () => {
 }, 1000);
 ```
 
-### Code 6-22
+### Code 6-23
 ```jsx
 var id = setInterval( () => {
   目的の動作
 }, 1000);
 ```
 
-### Code 6-23
+### Code 6-24
 ```jsx
 import React, { Component } from 'react';
 import { Text, View } from 'react-native';
@@ -367,14 +375,14 @@ export default class Counter extends Component {
 }
 ```
 
-### Code 6-24
+### Code 6-25
 ```jsx
 constructor(props) {
   // ここにコードを追加　
 }
 ```
 
-### Code 6-25
+### Code 6-26
 ```jsx
 constructor(props) {
   super(props);
@@ -385,7 +393,7 @@ constructor(props) {
 }
 ```
 
-### Code 6-26
+### Code 6-27
 ```jsx
 import React, { Component } from 'react';
 import { Text, View, TextInput, StyleSheet } from 'react-native';
