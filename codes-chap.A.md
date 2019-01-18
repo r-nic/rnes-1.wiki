@@ -178,11 +178,56 @@ constructor(props) {
 
 ### Code A-18
 ```jsx
-
+constructor(props) {
+  super(props);
+  this.state = { number: 1 };
+  setInterval(() => {
+    this.setState(prevState => {
+      return { number: prevState.number + 1 };
+    });
+  }, 1000);
+}
 ```
+
 ### Code A-19
 ```jsx
+import React, { Component } from 'react';
+import { Text, View, TextInput, StyleSheet } from 'react-native';
 
+export default class Calc extends Component {
+  
+  constructor(props) {
+    super(props);
+    this.onChangeText1 = this.onChangeText1.bind(this);
+    this.onChangeText2 = this.onChangeText2.bind(this);
+    
+    // Stateの宣言
+    this.state = {text1: "0", text2: "0"};
+  }
+  
+  // 1番目のTextInputにテキストが入力された際に呼ばれる関数
+  onChangeText1(text) {
+    // text変数には、入力された文字が格納されている
+    this.setState({text1: text});
+  }
+  
+  // 2番目のTextInputにテキストが入力された際に呼ばれる関数
+  onChangeText2(text) {
+    this.setState({text2: text});
+  }
+  
+  render() {
+    return (
+      <View style={styles.container}>
+        <TextInput style={styles.textInput} onChangeText={this.onChangeText1} value={this.state.text1}/>
+        <Text style={styles.op}> + </Text>
+        <TextInput style={styles.textInput} onChangeText={this.onChangeText2} value={this.state.text2} />
+        <Text style={styles.op}> = </Text>
+        <Text style={styles.op}>{ parseInt(this.state.text1) + parseInt(this.state.text2) }</Text>
+      </View>
+    );
+  }
+}
 ```
 ### Code A-20
 ```jsx
