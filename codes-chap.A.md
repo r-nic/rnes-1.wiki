@@ -40,7 +40,8 @@ export default class App extends Component {
       </View>
     );
   }
-}```
+}
+```
 
 ### Code A-6
 ```jsx
