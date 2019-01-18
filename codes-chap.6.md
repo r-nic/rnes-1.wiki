@@ -346,7 +346,7 @@ var id = setInterval( () => {
 ### Code 6-23
 ```jsx
 var id = setInterval( () => {
-  目的の動作
+  // 目的の動作
 }, 1000);
 ```
 
