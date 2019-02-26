@@ -201,9 +201,10 @@ export default class App extends Component {
 AppRegistry.registerComponent('SomeProject', () => YourDefaultComponent);
 ```
 
-"### Code5-24
+### Code5-24
 ```jsx
-```"
-"### Code5-25
+```
+
+### Code5-25
 ```jsx
-```"
+```
